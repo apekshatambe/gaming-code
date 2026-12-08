@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course | Codex</title>
+    <link rel="stylesheet" href="../homepage/codex.css">
+    <link rel="stylesheet" href="course.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="../homepage/index.html" aria-label="Codex home">
+            <span class="brand-name">CODEX</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="../homepage/index.html">Home</a></li>
+                <li><a href="course.html">Puzzle</a></li>
+                <li><a href="../learnpage/learnpage.html">Learn</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <form class="search-form" role="search">
+                <label class="visually-hidden" for="site-search">Search</label>
+                <input id="site-search" type="search" name="q" placeholder="Search...">
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="mode-switch">
+                <input type="checkbox" id="mode-toggle">
+                <label for="mode-toggle">Toggle mode</label>
+            </div>
+
+            <a href="../login.html" class="lgn-button">Login</a>
+        </div>
+    </header>
+    <!-- COURSE HEADER -->
+
+    <section class="course-header">
+        <img id="courseBanner" src="../images/1000_F_509303403_n7m04yrnxeu1fCN75dyJN5qAIrbz5ovW.jpg" class="python-course-img" alt="" aria-hidden="true">
+        <div class="text-of-py">
+            <p class="tagline">CODEX LEARNING</p>
+
+            <h1 id="courseTitle">Python Programming</h1>
+
+            <p id="courseDescription">
+                Learn programming step by step.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- MAIN COURSE AREA -->
+
+    <main class="course-layout">
+
+        <!-- VIDEO SECTION -->
+
+        <section class="video-section">
+
+            <div class="video-player">
+
+                <iframe
+                    id="videoPlayer"
+                    title="Course video"
+                    hidden
+                    allowfullscreen>
+                </iframe>
+
+                <div id="videoPlaceholder" class="video-placeholder" role="status">
+                    <p>Video for this lesson is coming soon.</p>
+                    <p>Use the lesson description and course content to continue.</p>
+                </div>
+
+            </div>
+
+            <div class="lesson-details">
+
+                <h2 id="lessonTitle">Introduction</h2>
+
+                <p id="lessonDescription">
+                    Start learning programming.
+                </p>
+
+                <div class="video-buttons">
+
+                    <button id="prevBtn">← Previous</button>
+
+                    <button id="nextBtn">Next Lesson →</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LESSON SIDEBAR -->
+
+        <aside class="lesson-sidebar">
+
+            <h2>Course Content</h2>
+
+            <p id="lessonCount">0 Lessons</p>
+
+            <div id="lessonList"></div>
+
+        </aside>
+
+    </main>
+
+
+    <script src="course.js"></script>
+
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="../homepage/index.html" aria-label="Codex home">
+            <span class="brand-name">CODEX</span>
+        </a>
+
+        <section class="footer-column" aria-labelledby="footer-navigation">
+            <h2 id="footer-navigation">Explore</h2>
+            <ul>
+                <li><a href="../homepage/index.html">Home</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="../learnpage/learnpage.html">Learn</a></li>
+                <li><a href="../login.html">Login</a></li>
+                <li><a href="../signup.html">Sign up</a></li>
+            </ul>
+        </section>
+
+        <p class="copyright">&copy; 2024 Codex. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
